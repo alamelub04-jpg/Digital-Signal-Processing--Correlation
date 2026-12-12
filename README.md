@@ -17,7 +17,7 @@ Step 5: Terminate the program.
 
 ## PROGRAM: 
 
-<img width="1600" height="1043" alt="image" src="https://github.com/user-attachments/assets/8a4b17dd-0013-465a-ad69-3d65cbdd7b77" />
+![Uploading image.png…]()
 
 <img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/7447c117-0188-44da-8711-8ed929a5282f" />
 
